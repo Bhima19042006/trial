@@ -1,2 +1,1 @@
-# trial
-Just for GIT commands/
+#Hello Friends
